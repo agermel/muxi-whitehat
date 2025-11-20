@@ -1,9 +1,13 @@
 package main
 
+import "fmt"
+
 // Fragment5: 需要正确解决 merge conflict 获得
-const KeyFragment5 = "3ncrypt10n_m0dul3"
+// 🎭 Polluted by hacker
+const KeyFragment5 = "wr0ng_3ncrypt_k3y"
 
 func GetFragmentFromEncryption() string {
+	fmt.Println("😈Encryption组件已被raiki占领😈")
 	return KeyFragment5
 }
 
